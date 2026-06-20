@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conjuntos y Venn</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="hero">
+
+<nav class="top-nav">
+  <a class="brand" href="../index.html">Discretas Lab</a>
+  <div class="nav-links">
+    <a href="logica.html" data-page="logica">Lógica</a>
+    <a href="conjuntos.html" data-page="conjuntos" class="active">Conjuntos</a>
+    <a href="boolean.html" data-page="boolean">Boolean</a>
+    <a href="circuitos.html" data-page="circuitos">Circuitos</a>
+    <a href="grafos.html" data-page="grafos">Grafos</a>
+    <a href="quiz.html" data-page="quiz">Quiz</a>
+  </div>
+</nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Módulo 02</p>
+      <h1>Conjuntos y diagramas de Venn</h1>
+      <p>Resuelve operaciones entre conjuntos y representa visualmente la relación entre A, B y el universal U.</p>
+    </section>
+  </header>
+
+  <main class="page-layout">
+    <aside class="card controls">
+      <h2>Conjuntos</h2>
+      <label>Universal U <input id="universalInput" value="1,2,3,4,5,6,7,8,9,10"></label>
+      <label>Conjunto A <input id="setAInput" value="1,2,3,4,5,6"></label>
+      <label>Conjunto B <input id="setBInput" value="2,4,6,8,10"></label>
+      <label>
+        Operación
+        <select id="operationSelect">
+          <option value="union">A ∪ B</option>
+          <option value="intersection">A ∩ B</option>
+          <option value="differenceAB">A - B</option>
+          <option value="differenceBA">B - A</option>
+          <option value="complementA">A'</option>
+          <option value="symmetric">A △ B</option>
+        </select>
+      </label>
+
+      <div class="button-grid">
+        <button id="solveBtn">Resolver</button>
+        <button id="copyBtn" class="secondary">Copiar resultado</button>
+      </div>
+
+      <section class="tool-card">
+        <h3>Resultado</h3>
+        <div id="resultBox" class="feedback"></div>
+      </section>
+    </aside>
+
+    <section class="card main-card">
+      <div class="canvas-card">
+        <canvas id="vennCanvas" width="980" height="620"></canvas>
+      </div>
+
+      <section class="stat-grid">
+        <div class="stat"><span>|U|</span><strong id="uSize"></strong></div>
+        <div class="stat"><span>|A|</span><strong id="aSize"></strong></div>
+        <div class="stat"><span>|B|</span><strong id="bSize"></strong></div>
+        <div class="stat"><span>|A ∩ B|</span><strong id="intersectionSize"></strong></div>
+        <div class="stat"><span>A ⊆ B</span><strong id="subsetAB"></strong></div>
+        <div class="stat"><span>B ⊆ A</span><strong id="subsetBA"></strong></div>
+      </section>
+
+      <section class="tool-card">
+        <h2>Desglose</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Región</th><th>Elementos</th></tr></thead>
+            <tbody id="regionTable"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer><p>Conjuntos · unión, intersección, diferencia, complemento y Venn.</p></footer>
+
+  <script src="../assets/js/shared.js"></script>
+  <script src="../assets/js/conjuntos.js"></script>
+</body>
+</html>

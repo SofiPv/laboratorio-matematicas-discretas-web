@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lógica proposicional</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="hero">
+
+<nav class="top-nav">
+  <a class="brand" href="../index.html">Discretas Lab</a>
+  <div class="nav-links">
+    <a href="logica.html" data-page="logica" class="active">Lógica</a>
+    <a href="conjuntos.html" data-page="conjuntos">Conjuntos</a>
+    <a href="boolean.html" data-page="boolean">Boolean</a>
+    <a href="circuitos.html" data-page="circuitos">Circuitos</a>
+    <a href="grafos.html" data-page="grafos">Grafos</a>
+    <a href="quiz.html" data-page="quiz">Quiz</a>
+  </div>
+</nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Módulo 01</p>
+      <h1>Lógica proposicional</h1>
+      <p>Generador de tablas de verdad para proposiciones con operadores lógicos básicos y compuestos.</p>
+    </section>
+  </header>
+
+  <main class="page-layout">
+    <aside class="card controls">
+      <h2>Proposición</h2>
+      <label>
+        Expresión lógica
+        <select id="expressionSelect"></select>
+      </label>
+
+      <div class="button-grid">
+        <button id="generateBtn">Generar tabla</button>
+        <button id="copyBtn" class="secondary">Copiar tabla</button>
+      </div>
+
+      <section class="tool-card">
+        <h3>Operadores</h3>
+        <div class="pill-list">
+          <span class="pill">¬P</span>
+          <span class="pill">P ∧ Q</span>
+          <span class="pill">P ∨ Q</span>
+          <span class="pill">P → Q</span>
+          <span class="pill">P ↔ Q</span>
+          <span class="pill">P ⊕ Q</span>
+        </div>
+      </section>
+
+      <section class="tool-card">
+        <h3>Clasificación</h3>
+        <div id="classificationBox" class="feedback"></div>
+      </section>
+    </aside>
+
+    <section class="card main-card">
+      <section class="formula-grid">
+        <article>
+          <p class="section-label">Expresión</p>
+          <div id="formulaBox" class="math-box"></div>
+        </article>
+        <article>
+          <p class="section-label">Lectura</p>
+          <div id="descriptionBox" class="math-box"></div>
+        </article>
+      </section>
+
+      <section class="tool-card">
+        <h2>Tabla de verdad</h2>
+        <div class="table-wrapper">
+          <table id="truthTable"></table>
+        </div>
+      </section>
+
+      <section class="tool-card">
+        <h2>Procedimiento</h2>
+        <ol id="stepsList"></ol>
+      </section>
+    </section>
+  </main>
+
+  <footer><p>Lógica proposicional · conectores y tablas de verdad.</p></footer>
+
+  <script src="../assets/js/shared.js"></script>
+  <script src="../assets/js/logica.js"></script>
+  <script>
+    window.MathJax = { tex: { inlineMath: [["\\\\(", "\\\\)"]], displayMath: [["\\\\[", "\\\\]"]] }, svg: { fontCache: "global" } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</body>
+</html>

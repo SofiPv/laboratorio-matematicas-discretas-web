@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laboratorio de Matemáticas Discretas</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="top-nav">
+      <a class="brand" href="index.html">Discretas Lab</a>
+      <div class="nav-links">
+        <a href="pages/logica.html">Lógica</a>
+        <a href="pages/conjuntos.html">Conjuntos</a>
+        <a href="pages/boolean.html">Boolean</a>
+        <a href="pages/circuitos.html">Circuitos</a>
+        <a href="pages/grafos.html">Grafos</a>
+        <a href="pages/quiz.html">Quiz</a>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Matemáticas discretas · Ciencias computacionales</p>
+      <h1>Laboratorio de Matemáticas Discretas</h1>
+      <p>
+        Proyecto web multipágina para practicar lógica proposicional, tablas de verdad,
+        operaciones con conjuntos, diagramas de Venn, álgebra booleana, compuertas lógicas,
+        grafos, árboles y modo examen.
+      </p>
+    </section>
+  </header>
+
+  <main class="container">
+    <section class="module-grid">
+      <a class="module-card" href="pages/logica.html">
+        <span>01</span>
+        <h2>Lógica proposicional</h2>
+        <p>Genera tablas de verdad con negación, conjunción, disyunción, condicional, bicondicional, XOR y equivalencia.</p>
+      </a>
+
+      <a class="module-card" href="pages/conjuntos.html">
+        <span>02</span>
+        <h2>Conjuntos y Venn</h2>
+        <p>Resuelve unión, intersección, diferencia, complemento y subconjuntos con diagrama de Venn.</p>
+      </a>
+
+      <a class="module-card" href="pages/boolean.html">
+        <span>03</span>
+        <h2>Álgebra booleana</h2>
+        <p>Simplifica expresiones comunes con leyes booleanas y muestra tabla de verdad del resultado.</p>
+      </a>
+
+      <a class="module-card" href="pages/circuitos.html">
+        <span>04</span>
+        <h2>Compuertas lógicas</h2>
+        <p>Simula AND, OR, NOT, NAND, NOR, XOR y circuitos combinados con A, B y C.</p>
+      </a>
+
+      <a class="module-card" href="pages/grafos.html">
+        <span>05</span>
+        <h2>Grafos y árboles</h2>
+        <p>Construye grafos desde una lista de aristas, visualiza nodos y calcula recorridos BFS/DFS.</p>
+      </a>
+
+      <a class="module-card" href="pages/quiz.html">
+        <span>06</span>
+        <h2>Modo examen</h2>
+        <p>Evalúa conceptos clave de lógica, conjuntos, boolean, circuitos y grafos con retroalimentación.</p>
+      </a>
+    </section>
+
+    <section class="panel">
+      <p class="section-label">Contenido rescatado</p>
+      <h2>De apuntes a herramienta interactiva</h2>
+      <div class="feature-grid">
+        <article>
+          <h3>Visualización</h3>
+          <p>Los temas con tablas, diagramas de Venn, compuertas y grafos se convierten en módulos visuales con Canvas.</p>
+        </article>
+        <article>
+          <h3>Validación</h3>
+          <p>Los ejercicios se resuelven automáticamente para que el usuario compare resultados y revise el procedimiento.</p>
+        </article>
+        <article>
+          <h3>Portafolio</h3>
+          <p>El repositorio queda como aplicación web didáctica, organizada en páginas y lista para GitHub Pages.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desarrollado con HTML, CSS, JavaScript, Canvas y MathJax.</p>
+  </footer>
+
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [["\\(", "\\)"]], displayMath: [["\\[", "\\]"]] },
+      svg: { fontCache: "global" }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</body>
+</html>

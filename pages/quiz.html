@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Matemáticas Discretas</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="hero">
+
+<nav class="top-nav">
+  <a class="brand" href="../index.html">Discretas Lab</a>
+  <div class="nav-links">
+    <a href="logica.html" data-page="logica">Lógica</a>
+    <a href="conjuntos.html" data-page="conjuntos">Conjuntos</a>
+    <a href="boolean.html" data-page="boolean">Boolean</a>
+    <a href="circuitos.html" data-page="circuitos">Circuitos</a>
+    <a href="grafos.html" data-page="grafos">Grafos</a>
+    <a href="quiz.html" data-page="quiz" class="active">Quiz</a>
+  </div>
+</nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Módulo 06</p>
+      <h1>Modo examen</h1>
+      <p>Evaluación rápida de lógica, conjuntos, álgebra booleana, compuertas y grafos.</p>
+    </section>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="button-row">
+        <button id="gradeBtn">Calificar</button>
+        <button id="resetBtn" class="secondary">Reiniciar</button>
+      </div>
+
+      <div id="quizArea"></div>
+      <div id="resultBox" class="feedback"></div>
+    </section>
+  </main>
+
+  <footer><p>Modo examen · retroalimentación automática.</p></footer>
+
+  <script src="../assets/js/shared.js"></script>
+  <script src="../assets/js/quiz.js"></script>
+</body>
+</html>

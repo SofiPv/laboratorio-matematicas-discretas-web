@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compuertas lógicas</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="hero">
+
+<nav class="top-nav">
+  <a class="brand" href="../index.html">Discretas Lab</a>
+  <div class="nav-links">
+    <a href="logica.html" data-page="logica">Lógica</a>
+    <a href="conjuntos.html" data-page="conjuntos">Conjuntos</a>
+    <a href="boolean.html" data-page="boolean">Boolean</a>
+    <a href="circuitos.html" data-page="circuitos" class="active">Circuitos</a>
+    <a href="grafos.html" data-page="grafos">Grafos</a>
+    <a href="quiz.html" data-page="quiz">Quiz</a>
+  </div>
+</nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Módulo 04</p>
+      <h1>Simulador de compuertas lógicas</h1>
+      <p>Construye y evalúa circuitos básicos con entradas A, B y C, representación visual y tabla de verdad.</p>
+    </section>
+  </header>
+
+  <main class="page-layout">
+    <aside class="card controls">
+      <h2>Entradas</h2>
+      <section class="switch-grid">
+        <div class="switch-card"><label><input id="inputA" type="checkbox"> A</label></div>
+        <div class="switch-card"><label><input id="inputB" type="checkbox"> B</label></div>
+        <div class="switch-card"><label><input id="inputC" type="checkbox"> C</label></div>
+      </section>
+
+      <label>
+        Circuito
+        <select id="circuitSelect"></select>
+      </label>
+
+      <div class="button-grid">
+        <button id="simulateBtn">Simular</button>
+        <button id="truthBtn" class="secondary">Generar tabla</button>
+      </div>
+
+      <section class="tool-card">
+        <h3>Salida</h3>
+        <div id="outputBox" class="feedback"></div>
+      </section>
+    </aside>
+
+    <section class="card main-card">
+      <div class="canvas-card">
+        <canvas id="circuitCanvas" width="980" height="620"></canvas>
+      </div>
+
+      <section class="tool-card">
+        <h2>Tabla de verdad del circuito</h2>
+        <div class="table-wrapper">
+          <table id="truthTable"></table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer><p>Compuertas lógicas · circuitos básicos y combinados.</p></footer>
+
+  <script src="../assets/js/shared.js"></script>
+  <script src="../assets/js/circuitos.js"></script>
+</body>
+</html>
